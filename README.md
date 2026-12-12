@@ -17,4 +17,4 @@ Cần có Claude Code, hoặc Claude desktop có tab Code.
 
 Không rành máy tính: mở Claude Code trong folder vừa giải nén và gõ "Đọc HUONG-DAN.md rồi cài 2 skill này giúp mình".
 
-Kho này chia sẻ riêng, vui lòng không đăng lại công khai.
+Edit đa thể loại là bản đổi tên của Boris 3D, bản quyền thuộc tác giả gốc. Giấy phép của font, model và âm thanh đi kèm nằm trong `edit-da-the-loai/THIRD-PARTY-NOTICES.txt`.
